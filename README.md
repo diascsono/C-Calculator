@@ -1,2 +1,2 @@
 # C-Calculator
-Uma simples calculadora programada em C, para as operações mais simples.
+Fiz essa simples calculadora, para sintetizar meu conhecimento no básico do C, com operações simples.
